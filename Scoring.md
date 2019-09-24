@@ -1,4 +1,10 @@
-The enemies are based on 5 different groups:
+The enemies are based on **5 different groups**:
+
+* Alpha (on hit: 3, on kill: 50)
+* Beta (on hit: 3, on kill: 50)
+* Gamma (on hit: 3, on kill: 50)
+* Delta (on hit: 3, on kill: 50)
+* Epsilon (on hit: 3, on kill: 50)
 
 # Alpha
 ![Alpha Enemy](https://github.com/florianBieck/spaceinvader/blob/master/src/assets/enemyAlpha.svg)
