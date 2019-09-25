@@ -1,6 +1,8 @@
 The score increases on **hitting** and **killing** an enemy.
 
-The increase is based on the hitted or killed enemy group (see below) and the time it took to kill it after the first hit. The faster the enemies are killed, the higher the increase.
+The increase is based on the hitted or killed enemy group (see below) and the time it took to kill it after the first hit.
+
+**The faster the enemies are killed, the higher the increase.**
 
 The enemies are based on **5 different groups**:
 
