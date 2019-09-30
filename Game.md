@@ -1,6 +1,9 @@
 This page describes how to use the game.
 
+## General
 The game has 30 levels and 5 different types of enemies. Some will shoot. Some will be hard to kill.
+
+After completing a level, there is small chance for a bonus health point to appear, which must be collected by the player to get one health point back.
 
 ## Game Route
 When routing on the game's site, the game will load and start immediatly.
